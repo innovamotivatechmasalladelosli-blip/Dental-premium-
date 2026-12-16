@@ -62,10 +62,10 @@ export const CLINIC_INFO = {
     'Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco',
   accessReference:
     'Ingresando por Av. Concepción del Valle y Av. Puerta del Sol, a dos minutos de Centrocity La Estrella.',
-  whatsappDisplay: '33 2480 9120',
+  whatsappDisplay: '+52 33 1716 3559',
   whatsappHref:
-    'https://wa.me/523324809120?text=Hola%20Dental%20Premium%2C%20me%20gustar%C3%ADa%20confirmar%20informaci%C3%B3n%20sobre%20una%20cita.',
-  phoneHref: 'tel:+523324809120',
+    'https://wa.me/523317163559?text=Hola%20Dental%20Premium%2C%20me%20gustar%C3%ADa%20confirmar%20informaci%C3%B3n%20sobre%20una%20cita.',
+  phoneHref: 'tel:+523317163559',
   mapsHref:
     'https://www.google.com/maps/search/?api=1&query=Avenida+Estrella+Real+del+Sol+45654+Tlajomulco+de+Z%C3%BA%C3%B1iga+Jalisco',
   hoursWeekdays: '9:00 AM – 7:30 PM',
@@ -270,7 +270,7 @@ export const CLINIC_FAQS: ClinicFaqItem[] = [
     id: 'urgencias',
     question: '¿Tienen espacio hoy si tengo dolor fuerte o una fractura?',
     answer:
-      'Sí. Reservamos espacios prioritarios de lunes a domingo para urgencias y dolor agudo. Puedes apartarlos directamente en la agenda en línea o escribirnos por WhatsApp al 33 2480 9120.',
+      'Sí. Reservamos espacios prioritarios de lunes a domingo para urgencias y dolor agudo. Puedes apartarlos directamente en la agenda en línea o escribirnos por WhatsApp al +52 33 1716 3559.',
   },
   {
     id: 'ninos',
