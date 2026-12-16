@@ -138,6 +138,66 @@ export function ConciergeDental({
         }),
       });
 
+      if (response.status === 404 || response.status === 405) {
+        const lower = trimmed.toLowerCase();
+        let reply =
+          'Con gusto te ayudo. En Dental Premium (Real del Sol) atendemos de lunes a sábado de 9:00 AM a 7:30 PM y domingos de 9:00 AM a 1:30 PM. ¿Te gustaría apartar tu valoración o limpieza?';
+        let fallbackSlot: ConciergeSuggestedSlot | undefined = {
+          treatmentId: 'valoracion',
+          dayOffset: nextGeneralSlot.dayOffset,
+          time: nextGeneralSlot.time,
+          isUrgent: false,
+          cardTitle: `${nextGeneralSlot.dayLabel} · ${nextGeneralSlot.time} · Valoración (30 min)`,
+          buttonLabel: `Apartar las ${nextGeneralSlot.time}`,
+        };
+        let followUps = ['Costo de limpieza dental', 'Ubicación del consultorio', 'Tengo dolor hoy'];
+
+        if (/dolor|urgenc|molest|inflam|fractur|quebr|sangr/.test(lower)) {
+          reply = `Lamento que tengas molestia; podemos darte atención prioritaria hoy mismo. Tengo un espacio de urgencia a las ${nextUrgentSlot.time} con la Dra. Elena Ramírez (consulta $550 MXN).`;
+          fallbackSlot = {
+            treatmentId: 'urgencia',
+            dayOffset: nextUrgentSlot.dayOffset,
+            time: nextUrgentSlot.time,
+            isUrgent: true,
+            cardTitle: `${nextUrgentSlot.dayLabel} · ${nextUrgentSlot.time} · Urgencia Dental (30 min)`,
+            buttonLabel: `Apartar las ${nextUrgentSlot.time}`,
+          };
+          followUps = ['¿Dónde están ubicados?', 'Formas de pago'];
+        } else if (/limpiez|sarro|profilax|costo|precio|cuanto|cuánto/.test(lower)) {
+          reply =
+            'La Limpieza Dental Ultrasónica tiene un costo estimado de $750 a $950 MXN (45 min) y la Valoración Digital $350 MXN, sin cargos por adelantado al agendar.';
+          fallbackSlot = {
+            treatmentId: 'limpieza',
+            dayOffset: nextGeneralSlot.dayOffset,
+            time: nextGeneralSlot.time,
+            isUrgent: false,
+            cardTitle: `${nextGeneralSlot.dayLabel} · ${nextGeneralSlot.time} · Limpieza Ultrasónica (45 min)`,
+            buttonLabel: `Apartar las ${nextGeneralSlot.time}`,
+          };
+          followUps = ['Ver horarios esta tarde', 'Ubicación y horarios'];
+        } else if (/ubicac|donde|dónde|direcc|llegar|estacion/.test(lower)) {
+          reply =
+            'Estamos en Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga (a 2 minutos de Centrocity La Estrella, con estacionamiento frente a la plaza).';
+          fallbackSlot = undefined;
+          followUps = ['Ver horarios esta tarde', 'Costo de limpieza dental'];
+        } else if (/horari|tarde|hoy|mañana|disponib|cita|agendar/.test(lower)) {
+          reply = `Hoy contamos con lugares disponibles como ${availableSlotsToday.slice(0, 3).join(', ')}. Puedes apartar el próximo espacio disponible en un clic aquí abajo.`;
+          followUps = ['Costo de limpieza dental', 'Ubicación del consultorio'];
+        }
+
+        setMessages((prev) => [
+          ...prev,
+          {
+            id: `ai-${Date.now()}`,
+            role: 'assistant',
+            text: reply,
+            suggestedSlot: fallbackSlot,
+            quickFollowUps: followUps,
+          },
+        ]);
+        return;
+      }
+
       const data = await response.json().catch(() => ({}));
 
       if (!response.ok) {

@@ -4,7 +4,11 @@ import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { CLINIC_INFO } from '../data/clinicData';
 
-maplibregl.setWorkerUrl(maplibreWorkerUrl);
+const resolvedWorkerUrl =
+  typeof window !== 'undefined'
+    ? new URL(maplibreWorkerUrl, window.location.href).href
+    : maplibreWorkerUrl;
+maplibregl.setWorkerUrl(resolvedWorkerUrl);
 
 // Real GPS coordinates for Av. Estrella, Fraccionamiento Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco
 const CLINIC_COORDS: [number, number] = [-103.39528, 20.52984];

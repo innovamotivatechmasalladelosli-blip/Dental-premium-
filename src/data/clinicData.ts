@@ -47,10 +47,12 @@ export interface VisitStep {
   detail: string;
 }
 
+const BASE_URL =
+  (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) || '/';
+
 export const CLINIC_IMAGES = {
-  heroSuite: '/images/consultorio-fachada.jpg',
-  specialistPortrait: '/src/assets/images/doctor_avatar_3d_1797380454796.jpg',
-  patientSmile: '/src/assets/images/clinic_patient_smile_1796687478670.jpg',
+  heroSuite: `${BASE_URL}images/consultorio-fachada.jpg`,
+  specialistPortrait: `${BASE_URL}images/doctor-avatar-3d.jpg`,
 } as const;
 
 export const CLINIC_INFO = {
