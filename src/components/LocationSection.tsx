@@ -24,7 +24,7 @@ export function LocationSection() {
                 Ubicación y horarios
               </p>
               <h2 className="mt-2 font-editorial text-[1.75rem] sm:text-[clamp(1.95rem,3vw,2.6rem)] font-medium leading-[1.14] tracking-[-0.02em] text-[#162228]">
-                Cerca de ti en Real del Sol, Tlajomulco.
+                Encuéntranos en Real del Sol, Guadalajara.
               </h2>
               <p className="mt-3.5 text-[14.5px] sm:text-[15.5px] leading-[1.6] text-[#162228]">
                 {CLINIC_INFO.locationFull}

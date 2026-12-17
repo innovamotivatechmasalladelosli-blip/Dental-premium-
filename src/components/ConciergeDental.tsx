@@ -1,7 +1,7 @@
 import { FormEvent, useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ArrowUp, CalendarCheck2, Clock, MessageCircle, RotateCcw, X } from 'lucide-react';
-import { TREATMENTS, TreatmentId } from '../data/clinicData';
+import { CLINIC_INFO, TREATMENTS, TreatmentId } from '../data/clinicData';
 import { ScheduleDay } from '../utils/bookingLogic';
 import { ThreeWaveBackdrop } from './ThreeWaveBackdrop';
 
@@ -177,7 +177,7 @@ export function ConciergeDental({
           followUps = ['Ver horarios esta tarde', 'Ubicación y horarios'];
         } else if (/ubicac|donde|dónde|direcc|llegar|estacion/.test(lower)) {
           reply =
-            'Estamos en Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga (a 2 minutos de Centrocity La Estrella, con estacionamiento frente a la plaza).';
+            `Estamos en ${CLINIC_INFO.locationFull}. Consulta la ruta exacta en Google Maps antes de visitarnos.`;
           fallbackSlot = undefined;
           followUps = ['Ver horarios esta tarde', 'Costo de limpieza dental'];
         } else if (/horari|tarde|hoy|mañana|disponib|cita|agendar/.test(lower)) {

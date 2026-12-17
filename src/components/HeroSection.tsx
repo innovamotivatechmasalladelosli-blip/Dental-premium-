@@ -51,7 +51,7 @@ export function HeroSection({
             className="lg:col-span-6 flex flex-col justify-center"
           >
             <p className="text-[12.5px] sm:text-[13px] font-medium tracking-[0.03em] text-[#1E9E8E]">
-              Real del Sol · Tlajomulco de Zúñiga
+              Real del Sol · Guadalajara
             </p>
 
             <h1 className="mt-3.5 sm:mt-5 font-editorial text-[2.15rem] sm:text-[clamp(2.6rem,4.3vw,3.9rem)] font-medium leading-[1.06] tracking-[-0.028em] text-[#162228]">
@@ -122,7 +122,7 @@ export function HeroSection({
                 <motion.img
                   style={{ y: imageY, scale: 1.02 }}
                   src={CLINIC_IMAGES.heroSuite}
-                  alt="Fachada del Consultorio Dental en Real del Sol, Tlajomulco"
+                  alt="Fachada de Clínica Dental Center en Calle Cometa 26, Real del Sol, Guadalajara"
                   onError={() => setHeroImgFailed(true)}
                   className="h-full w-full object-cover object-center"
                 />
@@ -135,7 +135,7 @@ export function HeroSection({
               )}
             </div>
             <p className="mt-3.5 text-[12px] sm:text-[12.5px] text-[#526066]">
-              Consultorio Clínica Dental Center · Plaza TCI, Av. Estrella
+              Clínica Dental Center · C. Cometa 26, Real del Sol
             </p>
           </motion.div>
         </div>

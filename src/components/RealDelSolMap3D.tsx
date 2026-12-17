@@ -10,8 +10,8 @@ const resolvedWorkerUrl =
     : maplibreWorkerUrl;
 maplibregl.setWorkerUrl(resolvedWorkerUrl);
 
-// Real GPS coordinates for Av. Estrella, Fraccionamiento Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco
-const CLINIC_COORDS: [number, number] = [-103.39528, 20.52984];
+// Coordinates decoded from the clinic's Google Maps Plus Code: 75GRGJH4+QQ.
+const CLINIC_COORDS: [number, number] = [-103.3930625, 20.5294375];
 
 // Free OpenFreeMap Liberty vector style (OpenStreetMap road precision + 3D buildings, no API key required)
 const VECTOR_STYLE_URL = 'https://tiles.openfreemap.org/styles/liberty';
@@ -68,12 +68,12 @@ export function RealDelSolMap3D() {
     // Custom clean clinic pin marker (Google Maps teardrop style in Clínica Dental Center deep teal)
     const pinWrapper = document.createElement('div');
     pinWrapper.className = 'flex flex-col items-center cursor-pointer select-none';
-    pinWrapper.setAttribute('aria-label', 'Ubicación de Clínica Dental Center en Real del Sol');
+    pinWrapper.setAttribute('aria-label', 'Ubicación de Clínica Dental Center en Calle Cometa 26');
 
     const badge = document.createElement('div');
     badge.className =
       'mb-1.5 rounded-full bg-white px-3 py-1 text-[11.5px] font-semibold tracking-[-0.01em] text-[#0F3D4C] shadow-[0_6px_18px_rgba(15,61,76,0.20)] border border-[#D8E2E6] whitespace-nowrap';
-    badge.textContent = 'Clínica Dental Center · Plaza TCI';
+    badge.textContent = 'Clínica Dental Center · C. Cometa 26';
 
     const svgNS = 'http://www.w3.org/2000/svg';
     const pinSvg = document.createElementNS(svgNS, 'svg');
@@ -120,7 +120,7 @@ export function RealDelSolMap3D() {
 
     const popupAddr = document.createElement('p');
     popupAddr.className = 'mt-0.5 text-[11.5px] leading-[1.45] text-[#526066]';
-    popupAddr.textContent = 'Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654';
+    popupAddr.textContent = CLINIC_INFO.locationFull;
 
     const popupLink = document.createElement('a');
     popupLink.href = CLINIC_INFO.mapsHref;
@@ -250,7 +250,7 @@ export function RealDelSolMap3D() {
       <div
         ref={mapContainerRef}
         className="absolute inset-0 h-full w-full"
-        aria-label="Mapa interactivo 2.5D de calles de Fraccionamiento Real del Sol, Tlajomulco de Zúñiga"
+        aria-label="Mapa interactivo 2.5D de calles de Real del Sol, Guadalajara, con la clínica en Calle Cometa 26"
       />
 
       {/* Subtle Loading Veil until Vector Tiles Paint */}

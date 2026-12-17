@@ -57,17 +57,14 @@ export const CLINIC_IMAGES = {
 
 export const CLINIC_INFO = {
   name: 'Clínica Dental Center',
-  locationShort: 'Real del Sol, Tlajomulco',
-  locationFull:
-    'Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco',
-  accessReference:
-    'Ingresando por Av. Concepción del Valle y Av. Puerta del Sol, a dos minutos de Centrocity La Estrella.',
+  locationShort: 'Real del Sol, Guadalajara',
+  locationFull: 'C. Cometa 26, Real del Sol, C.P. 45654, Guadalajara, Jalisco, México',
+  accessReference: 'Consulta la ruta exacta en Google Maps antes de visitarnos.',
   whatsappDisplay: '+52 33 1716 3559',
   whatsappHref:
-    'https://wa.me/523317163559?text=Hola%20Dental%20Premium%2C%20me%20gustar%C3%ADa%20confirmar%20informaci%C3%B3n%20sobre%20una%20cita.',
+    'https://wa.me/523317163559?text=Hola%20Cl%C3%ADnica%20Dental%20Center%2C%20me%20gustar%C3%ADa%20confirmar%20informaci%C3%B3n%20sobre%20una%20cita.',
   phoneHref: 'tel:+523317163559',
-  mapsHref:
-    'https://www.google.com/maps/search/?api=1&query=Avenida+Estrella+Real+del+Sol+45654+Tlajomulco+de+Z%C3%BA%C3%B1iga+Jalisco',
+  mapsHref: 'https://maps.app.goo.gl/4nYJH3qGDF23n4m19?g_st=ac',
   hoursWeekdays: '9:00 AM – 7:30 PM',
   hoursSunday: '9:00 AM – 1:30 PM',
   paymentMethods: [
@@ -220,7 +217,7 @@ export const PATIENT_TESTIMONIALS: PatientTestimonial[] = [
   {
     id: 't2',
     author: 'Carlos Mendoza',
-    context: 'Tlajomulco · Urgencia el mismo día',
+    context: 'Guadalajara · Urgencia el mismo día',
     rating: '5.0',
     quote:
       'Amanecí con un dolor fuerte de muela y pude apartar un espacio prioritario esa misma tarde desde mi celular. En menos de una hora ya estaba aliviado y con presupuesto claro.',
@@ -239,7 +236,7 @@ export const FIRST_VISIT_STEPS: VisitStep[] = [
   {
     step: '01',
     title: 'Recepción puntual sin filas',
-    detail: 'Respetamos tu horario reservado y contamos con estacionamiento frente a Plaza TCI.',
+    detail: 'Respetamos tu horario reservado y te compartimos la ubicación exacta para llegar.',
   },
   {
     step: '02',
@@ -288,7 +285,7 @@ export const CLINIC_FAQS: ClinicFaqItem[] = [
     id: 'estacionamiento',
     question: '¿Cuentan con estacionamiento en el consultorio?',
     answer:
-      'Sí, estamos ubicados en planta baja dentro de Plaza TCI sobre Av. Estrella #248 Local 4, con cajones de estacionamiento gratuitos justo frente al consultorio.',
+      'Estamos en C. Cometa 26, Real del Sol, C.P. 45654, Guadalajara, Jalisco. Abre el enlace de Google Maps de esta página para ver la ruta exacta.',
   },
 ];
 

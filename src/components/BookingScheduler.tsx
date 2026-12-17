@@ -735,7 +735,7 @@ export function BookingScheduler({
                         <div>
                           <dt className="text-[12px] text-[#526066]">Consultorio</dt>
                           <dd className="font-medium text-[#162228]">
-                            Plaza TCI, Av. Estrella #248 Local 4, Real del Sol
+                            C. Cometa 26, Real del Sol, C.P. 45654, Guadalajara
                           </dd>
                         </div>
                       </div>
@@ -795,7 +795,7 @@ export function BookingScheduler({
                   <div>
                     <p className="text-[12px] text-[#526066]">Ubicación</p>
                     <p className="mt-0.5 text-[14px] font-medium text-[#162228]">
-                      Plaza TCI, Av. Estrella #248 Local 4, Real del Sol
+                      C. Cometa 26, Real del Sol, C.P. 45654, Guadalajara
                     </p>
                   </div>
                 </div>

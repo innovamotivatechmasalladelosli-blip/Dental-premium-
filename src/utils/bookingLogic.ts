@@ -413,7 +413,7 @@ export function buildGoogleCalendarUrl(booking: ConfirmedBooking): string {
     dates: `${formatIcsTimestamp(start)}/${formatIcsTimestamp(end)}`,
     details: `Folio: ${booking.referenceCode}\nPaciente: ${booking.fullName}\nServicio: ${treatment.name}\nSin cargos por adelantado.`,
     location:
-      'Clínica Dental Center, Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco',
+      'Clínica Dental Center, C. Cometa 26, Real del Sol, C.P. 45654, Guadalajara, Jalisco',
   });
 
   return `https://calendar.google.com/calendar/render?${params.toString()}`;
@@ -434,7 +434,7 @@ export function buildIcsContent(booking: ConfirmedBooking): string {
     `DTEND:${formatIcsTimestamp(end)}`,
     `SUMMARY:Cita Clínica Dental Center — ${treatment.shortName}`,
     `DESCRIPTION:Folio ${booking.referenceCode}. Paciente: ${booking.fullName}. Servicio: ${treatment.name}.`,
-    'LOCATION:Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco',
+    'LOCATION:C. Cometa 26, Real del Sol, C.P. 45654, Guadalajara, Jalisco',
     'END:VEVENT',
     'END:VCALENDAR',
   ].join('\r\n');

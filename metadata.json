@@ -1,6 +1,6 @@
 {
   "name": "Clínica Dental Center — Clínica Dental en Real del Sol",
-  "description": "Clínica Dental Center en Real del Sol, Tlajomulco de Zúñiga. Agenda tu cita en 60 segundos o consulta con nuestro Concierge Dental.",
+  "description": "Clínica Dental Center en Real del Sol, Guadalajara. Agenda tu cita en 60 segundos o consulta con nuestro Concierge Dental.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
