@@ -55,7 +55,7 @@ export function Navbar({ openStatus, onBookClick, onUrgencyClick }: NavbarProps)
         {/* Zone 1: Clean single-line brand wordmark */}
         <a
           href="#inicio"
-          aria-label="Dental Premium — Inicio"
+          aria-label="Clínica Dental Center — Inicio"
           className="shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F3D4C] rounded-md"
         >
           <BrandLogo variant="dark" />

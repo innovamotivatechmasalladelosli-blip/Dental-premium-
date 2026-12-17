@@ -685,7 +685,7 @@ export function BookingScheduler({
                     </h4>
                     <p className="mt-1 text-[13px] text-[#526066]">
                       {patientType === 'first_time'
-                        ? 'Primera vez en Dental Premium'
+                        ? 'Primera vez en Clínica Dental Center'
                         : 'Paciente recurrente'}
                     </p>
 

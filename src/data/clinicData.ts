@@ -56,7 +56,7 @@ export const CLINIC_IMAGES = {
 } as const;
 
 export const CLINIC_INFO = {
-  name: 'Dental Premium',
+  name: 'Clínica Dental Center',
   locationShort: 'Real del Sol, Tlajomulco',
   locationFull:
     'Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco',

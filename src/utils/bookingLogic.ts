@@ -409,11 +409,11 @@ export function buildGoogleCalendarUrl(booking: ConfirmedBooking): string {
 
   const params = new URLSearchParams({
     action: 'TEMPLATE',
-    text: `Cita Dental Premium: ${treatment.shortName}`,
+    text: `Cita Clínica Dental Center: ${treatment.shortName}`,
     dates: `${formatIcsTimestamp(start)}/${formatIcsTimestamp(end)}`,
     details: `Folio: ${booking.referenceCode}\nPaciente: ${booking.fullName}\nServicio: ${treatment.name}\nSin cargos por adelantado.`,
     location:
-      'Dental Premium, Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco',
+      'Clínica Dental Center, Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco',
   });
 
   return `https://calendar.google.com/calendar/render?${params.toString()}`;
@@ -427,12 +427,12 @@ export function buildIcsContent(booking: ConfirmedBooking): string {
   return [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Dental Premium//Agendamiento Real del Sol//ES',
+    'PRODID:-//Clínica Dental Center//Agendamiento Real del Sol//ES',
     'BEGIN:VEVENT',
     `UID:${booking.referenceCode}@dentalpremium.mx`,
     `DTSTART:${formatIcsTimestamp(start)}`,
     `DTEND:${formatIcsTimestamp(end)}`,
-    `SUMMARY:Cita Dental Premium — ${treatment.shortName}`,
+    `SUMMARY:Cita Clínica Dental Center — ${treatment.shortName}`,
     `DESCRIPTION:Folio ${booking.referenceCode}. Paciente: ${booking.fullName}. Servicio: ${treatment.name}.`,
     'LOCATION:Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco',
     'END:VEVENT',

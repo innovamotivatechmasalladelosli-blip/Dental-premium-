@@ -1,6 +1,6 @@
 {
-  "name": "Dental Premium — Clínica Dental en Real del Sol",
-  "description": "Odontología precisa y sin dolor en Real del Sol, Tlajomulco de Zúñiga. Agenda tu cita en 60 segundos o consulta con nuestro Concierge Dental.",
+  "name": "Clínica Dental Center — Clínica Dental en Real del Sol",
+  "description": "Clínica Dental Center en Real del Sol, Tlajomulco de Zúñiga. Agenda tu cita en 60 segundos o consulta con nuestro Concierge Dental.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

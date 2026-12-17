@@ -44,7 +44,7 @@ export function Footer() {
         </div>
 
         <div className="mt-5 sm:mt-7 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4 text-[12.5px] sm:text-[13px] text-[#FAF9F6]/65">
-          <p>© {new Date().getFullYear()} Dental Premium · Real del Sol, Tlajomulco de Zúñiga.</p>
+          <p>© {new Date().getFullYear()} Clínica Dental Center · Real del Sol, Tlajomulco de Zúñiga.</p>
           <button
             type="button"
             onClick={() => setPrivacyOpen(true)}
@@ -82,7 +82,7 @@ export function Footer() {
             </div>
             <div className="mt-4 space-y-3 text-[14px] leading-[1.65] text-[#526066]">
               <p>
-                Dental Premium, con domicilio en Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco, utiliza tu nombre, número de WhatsApp y correo electrónico exclusivamente para confirmar, recordar o reagendar tu cita odontológica.
+                Clínica Dental Center, con domicilio en Plaza TCI, Av. Estrella #248 Local 4, Fracc. Real del Sol, C.P. 45654, Tlajomulco de Zúñiga, Jalisco, utiliza tu nombre, número de WhatsApp y correo electrónico exclusivamente para confirmar, recordar o reagendar tu cita odontológica.
               </p>
               <p>
                 Tus datos de contacto nunca se comparten con terceros ni se utilizan para publicidad no solicitada. Puedes solicitar la actualización o eliminación de tu registro directamente en recepción o vía WhatsApp al {CLINIC_INFO.whatsappDisplay}.

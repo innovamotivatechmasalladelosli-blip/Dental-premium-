@@ -65,15 +65,15 @@ export function RealDelSolMap3D() {
       'bottom-right'
     );
 
-    // Custom clean clinic pin marker (Google Maps teardrop style in Dental Premium deep teal)
+    // Custom clean clinic pin marker (Google Maps teardrop style in Clínica Dental Center deep teal)
     const pinWrapper = document.createElement('div');
     pinWrapper.className = 'flex flex-col items-center cursor-pointer select-none';
-    pinWrapper.setAttribute('aria-label', 'Ubicación de Dental Premium en Real del Sol');
+    pinWrapper.setAttribute('aria-label', 'Ubicación de Clínica Dental Center en Real del Sol');
 
     const badge = document.createElement('div');
     badge.className =
       'mb-1.5 rounded-full bg-white px-3 py-1 text-[11.5px] font-semibold tracking-[-0.01em] text-[#0F3D4C] shadow-[0_6px_18px_rgba(15,61,76,0.20)] border border-[#D8E2E6] whitespace-nowrap';
-    badge.textContent = 'Dental Premium · Plaza TCI';
+    badge.textContent = 'Clínica Dental Center · Plaza TCI';
 
     const svgNS = 'http://www.w3.org/2000/svg';
     const pinSvg = document.createElementNS(svgNS, 'svg');
@@ -116,7 +116,7 @@ export function RealDelSolMap3D() {
 
     const popupTitle = document.createElement('p');
     popupTitle.className = 'text-[13px] font-semibold text-[#0F3D4C]';
-    popupTitle.textContent = 'Dental Premium';
+    popupTitle.textContent = 'Clínica Dental Center';
 
     const popupAddr = document.createElement('p');
     popupAddr.className = 'mt-0.5 text-[11.5px] leading-[1.45] text-[#526066]';
@@ -224,7 +224,7 @@ export function RealDelSolMap3D() {
     return (
       <div className="relative h-full min-h-[380px] sm:min-h-[430px] w-full overflow-hidden rounded-[24px] border border-[#DDD6CA] bg-[#EEF1F3] flex flex-col items-center justify-center p-8 text-center">
         <p className="font-editorial text-[22px] font-medium text-[#162228]">
-          Dental Premium · Real del Sol
+          Clínica Dental Center · Real del Sol
         </p>
         <p className="mt-2 max-w-[36ch] text-[14px] text-[#526066]">
           {CLINIC_INFO.locationFull}

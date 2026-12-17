@@ -129,13 +129,13 @@ export function HeroSection({
               ) : (
                 <div className="h-full w-full bg-[#EAE4DC] flex items-center justify-center p-8 text-center">
                   <p className="font-editorial text-xl text-[#0F3D4C]">
-                    Dental Premium · Real del Sol
+                    Clínica Dental Center · Real del Sol
                   </p>
                 </div>
               )}
             </div>
             <p className="mt-3.5 text-[12px] sm:text-[12.5px] text-[#526066]">
-              Consultorio Dental Premium · Plaza TCI, Av. Estrella
+              Consultorio Clínica Dental Center · Plaza TCI, Av. Estrella
             </p>
           </motion.div>
         </div>

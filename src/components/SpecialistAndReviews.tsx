@@ -24,7 +24,7 @@ export function SpecialistAndReviews() {
               {!avatarFailed ? (
                 <img
                   src={CLINIC_IMAGES.specialistPortrait}
-                  alt="Avatar 3D de la Dra. Elena Ramírez, especialista titular de Dental Premium"
+                  alt="Avatar 3D de la Dra. Elena Ramírez, especialista titular de Clínica Dental Center"
                   referrerPolicy="no-referrer"
                   onError={() => setAvatarFailed(true)}
                   className="h-full w-full object-cover object-top"

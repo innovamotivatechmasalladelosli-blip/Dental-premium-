@@ -41,7 +41,7 @@ const INITIAL_QUICK_REPLIES = [
 const WELCOME_MESSAGE: ChatMessage = {
   id: 'welcome',
   role: 'assistant',
-  text: 'Hola, bienvenido a Dental Premium. Puedo ayudarte a elegir tu tratamiento, consultar costos estimados o encontrar el espacio más próximo hoy. ¿En qué te ayudo?',
+  text: 'Hola, bienvenido a Clínica Dental Center. Puedo ayudarte a elegir tu tratamiento, consultar costos estimados o encontrar el espacio más próximo hoy. ¿En qué te ayudo?',
   quickFollowUps: INITIAL_QUICK_REPLIES,
 };
 
@@ -141,7 +141,7 @@ export function ConciergeDental({
       if (response.status === 404 || response.status === 405) {
         const lower = trimmed.toLowerCase();
         let reply =
-          'Con gusto te ayudo. En Dental Premium (Real del Sol) atendemos de lunes a sábado de 9:00 AM a 7:30 PM y domingos de 9:00 AM a 1:30 PM. ¿Te gustaría apartar tu valoración o limpieza?';
+          'Con gusto te ayudo. En Clínica Dental Center (Real del Sol) atendemos de lunes a sábado de 9:00 AM a 7:30 PM y domingos de 9:00 AM a 1:30 PM. ¿Te gustaría apartar tu valoración o limpieza?';
         let fallbackSlot: ConciergeSuggestedSlot | undefined = {
           treatmentId: 'valoracion',
           dayOffset: nextGeneralSlot.dayOffset,
@@ -250,7 +250,7 @@ export function ConciergeDental({
           text:
             typeof data.reply === 'string' && data.reply.trim()
               ? data.reply
-              : 'Con gusto te ayudo a agendar en Dental Premium.',
+              : 'Con gusto te ayudo a agendar en Clínica Dental Center.',
           suggestedSlot,
           quickFollowUps: Array.isArray(data.quickFollowUps) ? data.quickFollowUps : [],
         },
@@ -293,7 +293,7 @@ export function ConciergeDental({
         <button
           type="button"
           onClick={() => setIsOpen(true)}
-          aria-label="Abrir chat de Dental Premium"
+          aria-label="Abrir chat de Clínica Dental Center"
           className="fixed bottom-3.5 right-3.5 sm:bottom-6 sm:right-6 z-40 inline-flex items-center gap-2 sm:gap-2.5 rounded-full bg-[#0F3D4C] px-3.5 py-2.5 sm:px-4 sm:py-3 text-[#FAF9F6] shadow-porcelain-lg hover:bg-[#0B2E3A] transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F3D4C]"
         >
           <MessageCircle size={17} strokeWidth={1.8} className="sm:w-[19px] sm:h-[19px]" aria-hidden="true" />
@@ -322,7 +322,7 @@ export function ConciergeDental({
               exit={{ opacity: 0, y: 12, scale: 0.98 }}
               transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
               role="dialog"
-              aria-label="Chat Dental Premium"
+              aria-label="Chat Clínica Dental Center"
               className="relative z-10 flex w-full h-[80dvh] max-h-[600px] md:w-[376px] md:h-[560px] flex-col overflow-hidden rounded-t-[24px] md:rounded-[20px] border border-[#DDD6CA] shadow-porcelain-lg bg-[#FAF9F6]"
             >
               {/* Clean Solid Header with Simple Chat Icon */}
@@ -333,7 +333,7 @@ export function ConciergeDental({
                   </span>
                   <div className="min-w-0">
                     <h2 className="font-sans text-[14.5px] font-semibold text-[#162228] truncate">
-                      Chat Dental Premium
+                      Chat Clínica Dental Center
                     </h2>
                     <p className="text-[12px] text-[#526066] truncate">
                       Dudas, costos y horarios disponibles

@@ -32,11 +32,11 @@ export function BrandLogo({ variant = 'dark' }: BrandLogoProps) {
         />
       </svg>
       <span
-        className={`font-editorial text-[18px] sm:text-[20px] font-medium tracking-[-0.02em] whitespace-nowrap shrink-0 ${
+        className={`font-editorial text-[15px] sm:text-[18px] font-medium tracking-[-0.02em] whitespace-nowrap shrink-0 ${
           isLight ? 'text-[#FAF9F6]' : 'text-[#162228]'
         }`}
       >
-        Dental Premium
+        Clínica Dental Center
       </span>
     </span>
   );

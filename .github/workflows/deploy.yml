@@ -1,4 +1,4 @@
-name: Deploy Dental Premium to GitHub Pages
+name: Deploy Clínica Dental Center to GitHub Pages
 
 on:
   push:
@@ -29,6 +29,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci --legacy-peer-deps
+
+      - name: Prepare Vite source entry point
+        run: cp index.source.html index.html
 
       - name: Build production bundle
         run: npm run build
