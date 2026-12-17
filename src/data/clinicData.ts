@@ -60,10 +60,10 @@ export const CLINIC_INFO = {
   locationShort: 'Real del Sol, Guadalajara',
   locationFull: 'C. Cometa 26, Real del Sol, C.P. 45654, Guadalajara, Jalisco, México',
   accessReference: 'Consulta la ruta exacta en Google Maps antes de visitarnos.',
-  whatsappDisplay: '+52 33 1716 3559',
+  whatsappDisplay: '+52 33 2047 7655',
   whatsappHref:
-    'https://wa.me/523317163559?text=Hola%20Cl%C3%ADnica%20Dental%20Center%2C%20me%20gustar%C3%ADa%20confirmar%20informaci%C3%B3n%20sobre%20una%20cita.',
-  phoneHref: 'tel:+523317163559',
+    'https://wa.me/523320477655?text=Hola%20Cl%C3%ADnica%20Dental%20Center%2C%20me%20gustar%C3%ADa%20confirmar%20informaci%C3%B3n%20sobre%20una%20cita.',
+  phoneHref: 'tel:+523320477655',
   mapsHref: 'https://maps.app.goo.gl/4nYJH3qGDF23n4m19?g_st=ac',
   hoursWeekdays: '9:00 AM – 7:30 PM',
   hoursSunday: '9:00 AM – 1:30 PM',
@@ -267,7 +267,7 @@ export const CLINIC_FAQS: ClinicFaqItem[] = [
     id: 'urgencias',
     question: '¿Tienen espacio hoy si tengo dolor fuerte o una fractura?',
     answer:
-      'Sí. Reservamos espacios prioritarios de lunes a domingo para urgencias y dolor agudo. Puedes apartarlos directamente en la agenda en línea o escribirnos por WhatsApp al +52 33 1716 3559.',
+      'Sí. Reservamos espacios prioritarios de lunes a domingo para urgencias y dolor agudo. Puedes apartarlos directamente en la agenda en línea o escribirnos por WhatsApp al +52 33 2047 7655.',
   },
   {
     id: 'ninos',
